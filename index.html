@@ -58,6 +58,12 @@ section{position:relative}.section{padding:125px 0}.section-head{display:flex;ju
 @media(max-width:680px){.hero-visual{height:auto;min-height:0;padding:40px 0 30px;margin-top:10px}.chip.c1{top:0}.chip.c2{top:6%}.chip.c3{bottom:0}.chip.c4{display:none}.dev-card{width:100%}}
 .dev-row b{max-width:230px;line-height:1.55}.chip.c5{top:47%;left:-18px;animation-delay:-4s;color:#f5a7d0}.chip.c6{top:60%;right:-18px;animation-delay:-2.7s;color:#ffd48a}
 @media(max-width:680px){.chip.c4,.chip.c5{display:none}.dev-row b{max-width:200px}}
+/* Card layout fix: keep text clear of the illustration */
+.project-card:not(.featured) h3,.project-card:not(.featured) p{max-width:60%}
+.project-card:not(.featured) .project-visual{width:32%;right:26px;top:84px;opacity:1}
+.project-card:not(.featured){min-height:340px}
+@media(max-width:900px){.project-grid{grid-template-columns:1fr}.project-card.featured{grid-column:auto}.project-card:not(.featured) h3,.project-card:not(.featured) p{max-width:62%}.project-card:not(.featured) .project-visual{width:30%}}
+@media(max-width:680px){.project-card:not(.featured) h3,.project-card:not(.featured) p{max-width:100%}.project-card:not(.featured) .project-visual{position:relative;right:auto;top:auto;width:100%;max-width:260px;height:170px;margin:18px auto 0;opacity:1;order:5}.project-card:not(.featured){min-height:0}}
 </style>
 </head>
 <body>
